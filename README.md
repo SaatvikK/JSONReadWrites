@@ -5,3 +5,4 @@ Current Languages:
 Python
 Node.js
 Go
+There's also DynamicGO.go — reading/writing a .json whose structure you don't know beforehand (map[string]any).
